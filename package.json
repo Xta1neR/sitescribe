@@ -1,43 +1,20 @@
 {
-  "name": "ai-website-cloner",
+  "name": "chaicode-cli",
   "version": "1.0.0",
-  "description": "AI-powered CLI tool to clone websites completely",
-  "main": "src/index.js",
   "type": "module",
   "bin": {
-    "clone-site": "./src/index.js"
+    "chaicode-cli": "./src/index.js"
   },
-  "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js",
-    "test": "node test-script.js",
-    "install-global": "npm install -g ."
-  },
-  "keywords": [
-    "website-cloner",
-    "ai",
-    "scraper",
-    "puppeteer",
-    "cli"
-  ],
-  "author": "Your Name Here",
-  "license": "MIT",
   "dependencies": {
-    "axios": "^1.6.0",
+    "axios": "^1.7.7",
     "chalk": "^5.3.0",
-    "commander": "^11.1.0",
-    "dotenv": "^16.3.1",
-    "fs-extra": "^11.1.1",
-    "inquirer": "^9.2.12",
-    "openai": "^4.20.1",
-    "ora": "^7.0.1",
-    "puppeteer": "^24.9.0",
-    "website-scraper-puppeteer": "^1.1.0"
-  },
-  "devDependencies": {
-    "nodemon": "^3.0.1"
-  },
-  "engines": {
-    "node": ">=18.0.0"
+    "cheerio": "^1.0.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^10.1.2",
+    "openai": "^4.67.3",
+    "ora": "^8.2.0",
+    "puppeteer": "^23.4.1"
   }
 }
