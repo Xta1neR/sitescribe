@@ -2,7 +2,7 @@ import OpenAI from "openai";
 import readline from "readline";
 import chalk from "chalk";
 import ora from "ora";
-import { handleWebsiteClone, createFiles } from "./tools/websiteCloner.js";
+import { handleWebsiteClone, createFiles } from "./src/tools/websiteCloner.js";
 import dotenv from "dotenv";
 dotenv.config();
 
@@ -146,7 +146,7 @@ export default async function chatWithAI() {
       }
 
       if (input.toLowerCase() === "exit") {
-        console.log(chalk.yellow("Phr milte hai Chai pe! 👋\n"));
+        console.log(chalk.yellow("Good bye Lets meet later, Happy Coding! 👋\n"));
         clearInterval(keepAlive);
         rl.close();
         return;
@@ -159,7 +159,7 @@ export default async function chatWithAI() {
       isProcessing = true;
       rl.pause(); 
 
-      const spinner = ora("Masala chai is being prepared, just wait a bit..").start();
+      const spinner = ora("Your Website Clone is being prepared, just wait a bit.").start();
 
       let response;
       try {

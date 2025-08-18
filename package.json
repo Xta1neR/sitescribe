@@ -1,9 +1,9 @@
 {
-  "name": "chaicode-cli",
+  "name": "sitescribe-cli",
   "version": "1.0.0",
   "type": "module",
   "bin": {
-    "chaicode-cli": "./src/index.js"
+    "sitescribe-cli": "./src/index.js"
   },
   "dependencies": {
     "axios": "^1.7.7",
